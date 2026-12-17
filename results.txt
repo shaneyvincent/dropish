@@ -1,0 +1,11 @@
+PASS 5 files sent, 162529290 bytes, progress callbacks received
+PASS five SHA-256 matches after the simulated return trip
+PASS duplicate names preserved in both directions
+PASS nested folders, Unicode, odd lengths, zero-byte file
+PASS incomplete copies rejected, no .part files, unsafe names refused
+PASS simulated Samsung, generic MTP and non-MTP interface selection
+PASS version report, receipt only after save, retry without duplicate on reconnect
+PASS two queued shares, original names, 29 MiB each, ignored pending/unrelated files, restart deduplication
+PASS bad digest, no saved partial, no incorrect receipt
+PASS legacy delivery to Downloads after two stable reads, exactly once
+PASS cancellation
