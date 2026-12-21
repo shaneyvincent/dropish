@@ -4,7 +4,7 @@ Move files between Finder and Android over USB, with a separate Android share fl
 
 ![Dropish campaign tile](preview.jpg)
 
-[Website](https://shaneyvincent.github.io/dropish-site/) · [Product page](https://s-h-y.com/#apps/dropish) · [Recorded test results](results.txt)
+[Website](https://s-h-y.com/dropish) · [Product page](https://s-h-y.com/#apps/dropish) · [Recorded test results](results.txt)
 
 [Instagram](https://www.instagram.com/dropishapp/) · [X](https://x.com/dropishapp) · [Email](mailto:dropish@s-h-y.com) · [SHY links](https://s-h-y.com/links)
 
