@@ -1,13 +1,26 @@
-# Drop!sh
+# Drop!sh · Android ↔ Mac over USB
 
-Move files between Finder and Android over USB, with a separate Android share flow.
+Move files between Finder and an Android phone, or send a selection through the Android share sheet. The Mac can browse without the companion app.
 
-![Dropish campaign tile](preview.jpg)
+**Free beta · Mac 1.11.4 · Android 1.10.5**  
+[Product tour](https://s-h-y.com/dropish) · [Downloads](https://s-h-y.com/#apps/dropish) · [Quick start](https://s-h-y.com/apps/Quick-Start.txt) · [Instagram](https://www.instagram.com/dropishapp/) · [X](https://x.com/dropishapp) · [Email](mailto:dropish@s-h-y.com)
 
-[Website](https://s-h-y.com/dropish) · [Product page](https://s-h-y.com/#apps/dropish) · [Recorded test results](results.txt)
+<p><img src="connect.png" width="30%" alt="Connect over USB"> <img src="pictures.png" width="30%" alt="Browse pictures"> <img src="download.png" width="30%" alt="Transfer files"></p>
 
-[Instagram](https://www.instagram.com/dropishapp/) · [X](https://x.com/dropishapp) · [Email](mailto:dropish@s-h-y.com) · [SHY links](https://s-h-y.com/links)
+## What happens when the cable comes out?
 
-Start with Mac/Transfer.swift and Mac/Inbox.swift, then compare the Android activity in Pixel with the simulated device in Tests. The tests cover interrupted transfers, duplicate delivery and digest mismatches. These results come from the development log. Hardware compatibility requires separate testing. This source selection omits vendor libraries, build tooling and signed packages.
+A phone share creates a temporary copy. The Mac saves and verifies the file before issuing a receipt. Android checks that receipt before cleaning up the temporary copy. The original stays on the phone.
 
-[Download the organized source sample](Dropish-source.zip) · [Transfer logic](Transfer.swift) · [Android activity](MainActivity.java) · [Simulated USB device](FakeMTP.c)
+| Situation | Expected behavior |
+| --- | --- |
+| Disconnect before confirmation | Keep the queued copy available for retry. |
+| Reconnect after confirmation | Skip the confirmed transfer, including on another Mac. Share the original again to resend. |
+| Phone cannot read a receipt | Keep the queued file. Check the destination before saving manually from Shared files. |
+
+## Inspect the implementation
+
+[Transfer logic](Transfer.swift) · [Android share activity](MainActivity.java) · [Simulated device](FakeMTP.c) · [Organized source sample](Dropish-source.zip)
+
+The [earlier simulated tests](results.txt) matched five SHA-256 digests after round trips, rejected incomplete copies and exercised cancellation and reconnects. These samples predate the current beta. Hardware behavior varies.
+
+Use a USB data cable, macOS 12 or later and Android 10 or later. The Mac beta is not notarized by Apple. See the quick start for installation limits and the [landing page repository](https://github.com/shaneyvincent/dropish-site) for the public redirect.
