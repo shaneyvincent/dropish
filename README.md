@@ -3,7 +3,7 @@
 Move files between Finder and an Android phone, or send a selection through the Android share sheet. The Mac can browse without the companion app.
 
 **Free beta · Mac 1.11.4 · Android 1.10.5**  
-[Product tour](https://s-h-y.com/dropish) · [Downloads](https://s-h-y.com/#apps/dropish) · [Quick start](https://s-h-y.com/apps/Quick-Start.txt) · [Instagram](https://www.instagram.com/dropishapp/) · [X](https://x.com/dropishapp) · [Email](mailto:dropish@s-h-y.com)
+[Product tour](https://s-h-y.com/dropish?utm_source=github) · [Downloads](https://s-h-y.com/?utm_source=github#apps/dropish) · [Quick start](https://s-h-y.com/apps/Quick-Start.txt) · [Instagram](https://www.instagram.com/dropishapp/) · [X](https://x.com/dropishapp) · [Email](mailto:dropish@s-h-y.com)
 
 <p><img src="connect.png" width="30%" alt="Connect over USB"> <img src="pictures.png" width="30%" alt="Browse pictures"> <img src="download.png" width="30%" alt="Transfer files"></p>
 
